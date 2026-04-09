@@ -1,0 +1,21 @@
+
+> expo-app@1.0.0 start:server
+> tsx server/index.ts
+
+Serving static Expo files with dynamic manifest routing
+Expo routing: Checking expo-platform header on / and /manifest
+Serving production web app from dist
+express server serving on port 5000
+GET /api/auth/me 401 in 17ms :: {"message":"Not authenticated"}
+GET /api/auth/me 401 in 5ms :: {"message":"Not authenticated"}
+GET /api/auth/me 401 in 17ms :: {"message":"Not authenticated"}
+POST /api/auth/login 401 in 1037ms :: {"message":"Invalid email or password"}
+POST /api/auth/forgot-password 200 in 1123ms :: {"message":"Password reset link…
+POST /api/auth/login 401 in 922ms :: {"message":"Invalid email or password"}
+POST /api/auth/signup 200 in 2783ms :: {"user":{"id":"QnhDoaKY78UKiU7LzbAixKwr4…
+GET /api/chat-messages 200 in 194ms :: []
+GET /api/health-readings 304 in 167ms :: []
+GET /api/appointments 304 in 118ms :: []
+GET /api/medical-records 304 in 172ms :: []
+PUT /api/profile 200 in 372ms :: {"user":{"id":"QnhDoaKY78UKiU7LzbAixKwr40K3","…
+POST /api/auth/logout 200 in 3ms :: {"message":"Logged out"}

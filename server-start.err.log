@@ -1,0 +1,15 @@
+[2026-03-25T06:38:34.739Z]  @firebase/firestore: Firestore (12.9.0): GrpcConnection RPC 'Listen' stream 0x1af542fe error. Code: 14 Message: 14 UNAVAILABLE: read ECONNRESET
+[2026-03-25T06:38:34.798Z]  @firebase/firestore: Firestore (12.9.0): GrpcConnection RPC 'Write' stream 0x1af542ff error. Code: 14 Message: 14 UNAVAILABLE: read ECONNRESET
+[2026-03-25T07:38:59.033Z]  @firebase/firestore: Firestore (12.9.0): BloomFilter error:  BloomFilterError: Invalid hash count: 0
+    at new BloomFilter (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\remote\bloom_filter.ts:64:13)
+    at WatchChangeAggregator.parseBloomFilter (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\remote\watch_change.ts:516:21)
+    at WatchChangeAggregator.handleExistenceFilter (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\remote\watch_change.ts:447:36)
+    at onWatchStreamChange (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\remote\remote_store.ts:481:44)
+    at PersistentListenStream.onNext (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\remote\persistent_stream.ts:673:27)
+    at <anonymous> (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\remote\persistent_stream.ts:541:23)
+    at <anonymous> (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\remote\persistent_stream.ts:595:18)
+    at <anonymous> (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\util\async_queue_impl.ts:136:7)
+    at <anonymous> (C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub\node_modules\@firebase\firestore\src\util\async_queue_impl.ts:187:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[2026-03-25T07:42:03.082Z]  @firebase/firestore: Firestore (12.9.0): GrpcConnection RPC 'Listen' stream 0x1af54301 error. Code: 14 Message: 14 UNAVAILABLE: read ECONNRESET
+^C^C

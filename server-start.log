@@ -1,0 +1,72 @@
+
+> expo-app@1.0.0 start:server
+> tsx server/index.ts
+
+Serving static Expo files with dynamic manifest routing
+Expo routing: Checking expo-platform header on / and /manifest
+express server serving on port 5000
+POST /api/auth/signup 200 in 3798ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18E…
+GET /api/auth/me 200 in 751ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/auth/me 401 in 44ms :: {"message":"Not authenticated"}
+POST /api/auth/login 200 in 1933ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EO…
+GET /api/health-readings 200 in 285ms :: []
+GET /api/appointments 200 in 187ms :: []
+GET /api/medical-records 200 in 173ms :: []
+GET /api/chat-messages 200 in 174ms :: []
+POST /api/auth/login 200 in 1520ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EO…
+GET /api/auth/me 200 in 333ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/health-readings 304 in 175ms :: []
+GET /api/appointments 304 in 176ms :: []
+GET /api/medical-records 304 in 208ms :: []
+GET /api/chat-messages 304 in 209ms :: []
+GET /api/auth/me 304 in 252ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/health-readings 304 in 195ms :: []
+GET /api/appointments 304 in 186ms :: []
+GET /api/medical-records 304 in 149ms :: []
+GET /api/chat-messages 304 in 149ms :: []
+GET /api/auth/me 304 in 130ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/health-readings 304 in 101ms :: []
+GET /api/appointments 304 in 107ms :: []
+GET /api/medical-records 304 in 132ms :: []
+GET /api/chat-messages 304 in 112ms :: []
+GET /api/auth/me 304 in 326ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/health-readings 304 in 195ms :: []
+GET /api/appointments 304 in 195ms :: []
+GET /api/medical-records 304 in 105ms :: []
+GET /api/chat-messages 304 in 107ms :: []
+GET /api/auth/me 304 in 1404ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2",…
+GET /api/health-readings 304 in 161ms :: []
+GET /api/appointments 304 in 158ms :: []
+GET /api/medical-records 304 in 180ms :: []
+GET /api/chat-messages 304 in 176ms :: []
+POST /api/chat-messages 200 in 532ms :: {"id":"a2d45456-cff9-4f1a-9bb0-7d000267…
+POST /api/chat-messages 200 in 308ms :: {"id":"cecf589f-039e-43de-a849-32a07c03…
+DELETE /api/chat-messages 200 in 506ms :: {"message":"Chat cleared"}
+GET /api/auth/me 304 in 986ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/health-readings 304 in 237ms :: []
+GET /api/chat-messages 200 in 257ms :: []
+GET /api/medical-records 304 in 264ms :: []
+GET /api/appointments 304 in 261ms :: []
+GET /api/health-readings 304 in 392ms :: []
+GET /api/appointments 304 in 377ms :: []
+GET /api/medical-records 304 in 378ms :: []
+GET /api/chat-messages 304 in 378ms :: []
+GET /api/auth/me 304 in 377ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/auth/me 304 in 149ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/health-readings 304 in 104ms :: []
+GET /api/appointments 304 in 402ms :: []
+GET /api/medical-records 304 in 203ms :: []
+GET /api/chat-messages 304 in 203ms :: []
+DELETE /api/chat-messages 200 in 166ms :: {"message":"Chat cleared"}
+GET /api/auth/me 304 in 107ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EOQ2","…
+GET /api/health-readings 304 in 195ms :: []
+GET /api/chat-messages 200 in 192ms :: []
+GET /api/appointments 304 in 171ms :: []
+GET /api/medical-records 304 in 171ms :: []
+POST /api/auth/logout 200 in 15ms :: {"message":"Logged out"}
+POST /api/auth/login 200 in 1805ms :: {"user":{"id":"Njs2oo4Gyjfeex5orcB5qA18EO…
+GET /api/health-readings 304 in 278ms :: []
+GET /api/medical-records 304 in 279ms :: []
+GET /api/appointments 304 in 300ms :: []
+GET /api/chat-messages 304 in 289ms :: []
+POST /api/auth/logout 200 in 10ms :: {"message":"Logged out"}

@@ -1,0 +1,10 @@
+
+> expo-app@1.0.0 start:server
+> tsx server/index.ts
+
+Serving static Expo files with dynamic manifest routing
+Expo routing: Checking expo-platform header on / and /manifest
+Serving production web app from dist
+express server serving on port 5000
+baseUrl http://localhost:5000
+expsUrl localhost:5000

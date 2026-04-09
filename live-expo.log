@@ -1,0 +1,10 @@
+
+> expo-app@1.0.0 start:app
+> npx expo start --lan --clear
+
+env: load .env.local
+env: export FIREBASE_API_KEY FIREBASE_AUTH_DOMAIN FIREBASE_PROJECT_ID FIREBASE_STORAGE_BUCKET FIREBASE_MESSAGING_SENDER_ID FIREBASE_APP_ID FIREBASE_MEASUREMENT_ID SESSION_SECRET
+Starting project at C:\Users\HP\OneDrive\Desktop\Advanced website\Pregnancy-Care-Hub (1)\Pregnancy-Care-Hub
+React Compiler enabled
+Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
